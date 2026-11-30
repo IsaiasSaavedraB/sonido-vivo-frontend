@@ -1,0 +1,11 @@
+# Dependencias y compilación
+node_modules
+dist
+dist-ssr
+*.local
+
+# Archivos de editor y sistema
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
